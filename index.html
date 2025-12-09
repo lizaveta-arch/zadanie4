@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 4 - Карточки</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="red-stripe top-stripe"></div>
+    
+    <div class="header-left">
+        <div class="burger-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="header-text">текст</div>
+    </div>
+
+    <div class="page-title"> Флип карточки</div>
+    
+    <div class="cards-container">
+        <div class="card" data-card="1">
+            <div class="card-front">
+                <div class="card-image">
+                    <img src="1.png" alt="Карточка 1">
+                </div>
+                <div class="card-text">
+                    <p>Текст 1</p>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+            <div class="card-back">
+                <div class="back-content">
+                    <h3>Обратная сторона</h3>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="card" data-card="2">
+            <div class="card-front">
+                <div class="card-image">
+                    <img src="1.png" alt="Карточка 2">
+                </div>
+                <div class="card-text">
+                    <p>Текст 2</p>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+            <div class="card-back">
+                <div class="back-content">
+                    <h3>Обратная сторона</h3>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="card" data-card="3">
+            <div class="card-front">
+                <div class="card-image">
+                    <img src="1.png" alt="Карточка 3">
+                </div>
+                <div class="card-text">
+                    <p>Текст 3</p>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+            <div class="card-back">
+                <div class="back-content">
+                    <h3>Обратная сторона</h3>
+                </div>
+                <button class="flip-btn">
+                    <i class="fas fa-sync-alt"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="continue-btn-container">
+        <button class="continue-btn" id="continue-btn" disabled>
+            Продолжить
+        </button>
+    </div>
+
+    <div class="red-stripe bottom-stripe"></div>
+    
+    <script src="cards.js"></script>
+</body>
+</html>
